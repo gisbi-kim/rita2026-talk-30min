@@ -4,10 +4,10 @@
 
   const short = document.documentElement.dataset.edition === 'short';
   const bundleName = short ? 'rita2026-30min-talk-offline' : 'rita2026-bridging-navigation-talk-offline';
-  const slideCount = document.querySelectorAll('.slide-image').length;
+  const slideCount = document.querySelectorAll('.slides > section').length;
   const videoCount = document.querySelectorAll('video').length;
   const assetAttributes = [
-    ['.slide-image, .lesson-frame, video', ['data-src', 'poster']],
+    ['img[data-src], video', ['data-src', 'poster']],
     ['link[rel="stylesheet"], link[rel="icon"]', ['href']],
     ['script[src]', ['src']],
   ];

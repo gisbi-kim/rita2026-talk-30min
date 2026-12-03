@@ -1,6 +1,6 @@
 # From Maps to Memory
 
-Giseop Kim's 30-minute RiTA 2026 invited talk in Daejeon. This edition includes 45 slides and three embedded videos.
+Giseop Kim's 30-minute RiTA 2026 invited talk in Daejeon. This edition includes 46 slides and three embedded videos.
 
 [Open the presentation](https://gisbi-kim.github.io/rita2026-talk-30min/)
 
