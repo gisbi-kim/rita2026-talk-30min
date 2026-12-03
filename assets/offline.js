@@ -7,7 +7,7 @@
   const slideCount = document.querySelectorAll('.slide-image').length;
   const videoCount = document.querySelectorAll('video').length;
   const assetAttributes = [
-    ['.slide-image, video', ['data-src', 'poster']],
+    ['.slide-image, .lesson-frame, video', ['data-src', 'poster']],
     ['link[rel="stylesheet"], link[rel="icon"]', ['href']],
     ['script[src]', ['src']],
   ];

@@ -19,6 +19,7 @@
     .reveal{position:absolute;inset:0 0 64px;height:auto;color:#111;font-size:24px}
     .reveal .slides>section{padding:0;width:1920px;height:1080px;background:white;overflow:hidden}
     .reveal .slides img.slide-image{display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;box-shadow:none;object-fit:fill}
+    .reveal .slides img.lesson-frame{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;background:#fff;clip-path:polygon(0 0,100% 0,100% 92%,87% 92%,87% 100%,0 100%);transition:none}
     .reveal .slides video.slide-video{position:absolute;max-width:none;max-height:none;margin:0;object-fit:fill;background:#000;z-index:2}
     .toolbar{color:#edeff2;position:absolute;bottom:0;left:0;right:0;min-height:64px;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#15171a;border-top:1px solid #303238;font-size:13px}
     .identity{display:flex;flex-direction:column;gap:4px;white-space:nowrap}.identity strong{font-weight:600;font-size:14px}.identity a{color:#71e4c5;text-decoration:none}.identity a:hover{text-decoration:underline}.identity span{font-size:11px;color:#9ba0a9;letter-spacing:.02em}
@@ -57,7 +58,14 @@
 <section id="slide-18" data-number="18" aria-label="Slide 18"><img class="slide-image" data-src="slides/slide-18.jpg" alt="Lifelong Mapping (LT-mapper)   Tri-map system" width="1920" height="1080"></section>
 <section id="slide-19" data-number="19" aria-label="Slide 19"><img class="slide-image" data-src="slides/slide-19.jpg" alt="Lifelong Mapping (LT-mapper) —  Limitations" width="1920" height="1080"></section>
 <section id="slide-20" data-number="20" aria-label="Slide 20"><img class="slide-image" data-src="slides/slide-20.jpg" alt="Lifelong Mapping ( ELite" width="1920" height="1080"></section>
-<section id="slide-21" data-number="21" aria-label="Slide 21"><img class="slide-image" data-src="slides/slide-21.jpg" alt="Lifelong Mapping —  Lessons Learned" width="1920" height="1080"></section>
+<section id="slide-21" data-number="21" aria-label="Slide 21">
+  <img class="slide-image" data-src="slides/slide-21.jpg" alt="Lifelong Mapping — Lessons Learned" width="1920" height="1080">
+  <!-- Stack earlier frames on top. Each advance removes one frame and the slide number stays visible. -->
+  <img class="lesson-frame fragment fade-out" data-fragment-index="3" data-src="slides/lessons-remembr.jpg" alt="" width="1920" height="1080">
+  <img class="lesson-frame fragment fade-out" data-fragment-index="2" data-src="slides/lessons-mr-scalemaster.jpg" alt="" width="1920" height="1080">
+  <img class="lesson-frame fragment fade-out" data-fragment-index="1" data-src="slides/lessons-dust3r.jpg" alt="" width="1920" height="1080">
+  <img class="lesson-frame fragment fade-out" data-fragment-index="0" data-src="slides/lessons-questions.jpg" alt="" width="1920" height="1080">
+</section>
 <section id="slide-22" data-number="22" aria-label="Slide 22"><img class="slide-image" data-src="slides/slide-22.jpg" alt="Geometric foundation model (GFM) for Visual SLAM  Dust3r: Geometric 3d vision made easy, CVPR 2024" width="1920" height="1080"><video class="slide-video" style="left:12.846875%;top:27.941718%;width:74.587328%;height:58.645728%" data-src="media/media2-web.mp4" poster="media/media2-web.jpg" controls playsinline preload="none" aria-label="Slide 22 video"></video></section>
 <section id="slide-23" data-number="23" aria-label="Slide 23"><img class="slide-image" data-src="slides/slide-23.jpg" alt="How to use GFMs for multi-robots unknown each other?  Problem definition" width="1920" height="1080"></section>
 <section id="slide-24" data-number="24" aria-label="Slide 24"><img class="slide-image" data-src="slides/slide-24.jpg" alt="How to use GFMs for multi-robots unknown each other?  Scale" width="1920" height="1080"></section>
