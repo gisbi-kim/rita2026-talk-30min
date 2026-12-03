@@ -55,7 +55,8 @@
     for (let start = 0; start < paths.length; start += batchSize) {
       await Promise.all(paths.slice(start, start + batchSize).map(async (path) => {
         const response = await fetchAsset(path);
-        entries[bundleName + '/' + path] = new Uint8Array(await response.arrayBuffer());
+        const filename = path.split(/[?#]/, 1)[0];
+        entries[bundleName + '/' + filename] = new Uint8Array(await response.arrayBuffer());
         loaded += 1;
         button.textContent = 'Preparing ZIP · ' + Math.floor(loaded * 100 / paths.length) + '%';
       }));
