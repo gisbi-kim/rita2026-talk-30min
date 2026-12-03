@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" data-edition="short">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>From Maps to Memory · RiTA 2026 · 30-minute edition</title>
+  <meta name="description" content="The 45-slide edition of Giseop Kim's RiTA 2026 invited talk in Daejeon.">
+  <meta property="og:title" content="From Maps to Memory · RiTA 2026 · 30-minute edition">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gisbi-kim.github.io/rita2026-talk-30min/">
+  <link rel="canonical" href="https://gisbi-kim.github.io/rita2026-talk-30min/">
+  <link rel="icon" type="image/webp" href="assets/rita-2026-logo.webp">
+  <meta name="theme-color" content="#00cc99">
+  <link rel="stylesheet" href="vendor/reset.css">
+  <link rel="stylesheet" href="vendor/reveal.css">
+  <style>
+    :root{color-scheme:dark;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#15171a;color:#edeff2}
+    html.reveal-full-page,.reveal-viewport{background:#15171a}*{box-sizing:border-box}body{margin:0;height:100dvh;overflow:hidden;background:#15171a;color:#edeff2}
+    .reveal{position:absolute;inset:0 0 64px;height:auto;color:#111;font-size:24px}
+    .reveal .slides>section{padding:0;width:1920px;height:1080px;background:white;overflow:hidden}
+    .reveal .slides img.slide-image{display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;box-shadow:none;object-fit:fill}
+    .reveal .slides video.slide-video{position:absolute;max-width:none;max-height:none;margin:0;object-fit:fill;background:#000;z-index:2}
+    .toolbar{color:#edeff2;position:absolute;bottom:0;left:0;right:0;min-height:64px;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#15171a;border-top:1px solid #303238;font-size:13px}
+    .identity{display:flex;flex-direction:column;gap:4px;white-space:nowrap}.identity strong{font-weight:600;font-size:14px}.identity a{color:#71e4c5;text-decoration:none}.identity a:hover{text-decoration:underline}.identity span{font-size:11px;color:#9ba0a9;letter-spacing:.02em}
+    .navigation,.tools{display:flex;align-items:center;gap:9px}button,select,input,.download{font:inherit;color:inherit}
+    button,select,.download{border:1px solid #41454c;background:#23262b;border-radius:7px;padding:8px 11px;cursor:pointer;min-height:36px}
+    .download:disabled{opacity:.7;cursor:progress}.download{text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center}.download:hover,button:hover,select:hover{background:#32363e}button:disabled{opacity:.3;cursor:default}.download:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #8df4d7;outline-offset:3px}
+    input{width:48px;text-align:center;background:#23262b;border:1px solid #41454c;border-radius:6px;padding:7px 2px;appearance:textfield}input::-webkit-inner-spin-button{appearance:none}
+    .count{color:#a4a9b1;min-width:30px}.hint{color:#9ba0a9;font-size:11px}.reveal .progress{color:#00cc99;height:2px}
+    dialog{width:min(1120px,94vw);height:85dvh;max-height:85dvh;background:#1c1f24;color:#edeff2;border:1px solid #454b54;border-radius:12px;padding:22px}dialog::backdrop{background:rgba(0,0,0,.75)}
+    .dialog-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.dialog-top h2{font-size:18px;font-weight:600}.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}.thumb{padding:0;background:transparent;border:1px solid #41454c;text-align:left;overflow:hidden}.thumb img{width:100%;display:block;aspect-ratio:16/9}.thumb span{display:block;padding:9px 10px;font-size:12px}.thumb.active{border-color:#00cc99}
+    @media(max-width:1100px){.hint{display:none}}
+    @media(max-width:900px){.identity{display:none}}
+    @media(max-width:700px){.toolbar{padding:9px 10px;gap:6px;justify-content:center}.identity{display:none}.hint{display:none}.tools{gap:5px}button,select,.download{padding:8px;font-size:12px}.navigation{gap:4px}input{width:38px}.count{min-width:25px}.reveal{bottom:64px}}
+    @media(max-width:450px){#fullscreen{display:none}.toolbar{padding:9px 6px}}
+  </style>
+</head>
+<body>
+  <main class="reveal" aria-label="Presentation"><div class="slides">
+<section id="slide-1" data-number="1" aria-label="Slide 1"><img class="slide-image" data-src="slides/slide-01.jpg" alt="From Maps to Memory: Bridging the Perception–Reasoning Gap for Long-Term Robot Navigation. Giseop Kim, DGIST. RiTA 2026 Daejeon." width="1920" height="1080"></section>
+<section id="slide-2" data-number="2" aria-label="Slide 2"><img class="slide-image" data-src="slides/slide-02.jpg" alt="About Me 2022: PhD (KAIST, South Korea)" width="1920" height="1080"></section>
+<section id="slide-3" data-number="3" aria-label="Slide 3"><img class="slide-image" data-src="slides/slide-03.jpg" alt="The image is from  https://bridging-navigation.github.io/website/" width="1920" height="1080"></section>
+<section id="slide-4" data-number="4" aria-label="Slide 4"><img class="slide-image" data-src="slides/slide-04.jpg" alt="▸  Complex" width="1920" height="1080"></section>
+<section id="slide-5" data-number="5" aria-label="Slide 5"><img class="slide-image" data-src="slides/slide-05.jpg" alt="Robot Navigation  Applications: (Map-based)" width="1920" height="1080"><video class="slide-video" style="left:42.730266%;top:35.264815%;width:54.473688%;height:54.473695%" data-src="media/media1.mp4" poster="media/poster-6.png" controls playsinline preload="none" aria-label="Slide 5 video"></video></section>
+<section id="slide-6" data-number="6" aria-label="Slide 6"><img class="slide-image" data-src="slides/slide-06.jpg" alt="Lifelong  Robot Navigation" width="1920" height="1080"></section>
+<section id="slide-7" data-number="7" aria-label="Slide 7"><img class="slide-image" data-src="slides/slide-07.jpg" alt="Map Maps" width="1920" height="1080"></section>
+<section id="slide-8" data-number="8" aria-label="Slide 8"><img class="slide-image" data-src="slides/slide-08.jpg" alt="Memory May" width="1920" height="1080"></section>
+<section id="slide-9" data-number="9" aria-label="Slide 9"><img class="slide-image" data-src="slides/slide-09.jpg" alt="Language Instruction and Interactive Navigation Embodied agent:" width="1920" height="1080"></section>
+<section id="slide-10" data-number="10" aria-label="Slide 10"><img class="slide-image" data-src="slides/slide-10.jpg" alt="Using ChatGPT, generated by myself. Human-robot Interactive Navigation –" width="1920" height="1080"></section>
+<section id="slide-11" data-number="11" aria-label="Slide 11"><img class="slide-image" data-src="slides/slide-11.jpg" alt="Solution 1: LT-Mem. IROS 2026 Best Paper Award Winner, 1 of 1,933 papers." width="1920" height="1080"></section>
+<section id="slide-12" data-number="12" aria-label="Slide 12"><img class="slide-image" data-src="slides/slide-12.jpg" alt="Human-robot Interactive Navigation –  Key Challenges" width="1920" height="1080"></section>
+<section id="slide-13" data-number="13" aria-label="Slide 13"><img class="slide-image" data-src="slides/slide-13.jpg" alt="Lifelong Navigation Memory Construction and Management" width="1920" height="1080"></section>
+<section id="slide-14" data-number="14" aria-label="Slide 14"><img class="slide-image" data-src="slides/slide-14.jpg" alt="Recap: Robot Mapping  Geometrically faithful representations" width="1920" height="1080"></section>
+<section id="slide-15" data-number="15" aria-label="Slide 15"><img class="slide-image" data-src="slides/slide-15.jpg" alt="Recap: Robot Mapping  Toward higher-level scene understanding" width="1920" height="1080"></section>
+<section id="slide-16" data-number="16" aria-label="Slide 16"><img class="slide-image" data-src="slides/slide-16.jpg" alt="LiDAR-based 3D Reconstruction: 1." width="1920" height="1080"></section>
+<section id="slide-17" data-number="17" aria-label="Slide 17"><img class="slide-image" data-src="slides/slide-17.jpg" alt="Lifelong Mapping (LT-mapper)   A Modular Framework for" width="1920" height="1080"></section>
+<section id="slide-18" data-number="18" aria-label="Slide 18"><img class="slide-image" data-src="slides/slide-18.jpg" alt="Lifelong Mapping (LT-mapper)   Tri-map system" width="1920" height="1080"></section>
+<section id="slide-19" data-number="19" aria-label="Slide 19"><img class="slide-image" data-src="slides/slide-19.jpg" alt="Lifelong Mapping (LT-mapper) —  Limitations" width="1920" height="1080"></section>
+<section id="slide-20" data-number="20" aria-label="Slide 20"><img class="slide-image" data-src="slides/slide-20.jpg" alt="Lifelong Mapping ( ELite" width="1920" height="1080"></section>
+<section id="slide-21" data-number="21" aria-label="Slide 21"><img class="slide-image" data-src="slides/slide-21.jpg" alt="Lifelong Mapping —  Lessons Learned" width="1920" height="1080"></section>
+<section id="slide-22" data-number="22" aria-label="Slide 22"><img class="slide-image" data-src="slides/slide-22.jpg" alt="Geometric foundation model (GFM) for Visual SLAM  Dust3r: Geometric 3d vision made easy, CVPR 2024" width="1920" height="1080"><video class="slide-video" style="left:12.846875%;top:27.941718%;width:74.587328%;height:58.645728%" data-src="media/media2-web.mp4" poster="media/media2-web.jpg" controls playsinline preload="none" aria-label="Slide 22 video"></video></section>
+<section id="slide-23" data-number="23" aria-label="Slide 23"><img class="slide-image" data-src="slides/slide-23.jpg" alt="How to use GFMs for multi-robots unknown each other?  Problem definition" width="1920" height="1080"></section>
+<section id="slide-24" data-number="24" aria-label="Slide 24"><img class="slide-image" data-src="slides/slide-24.jpg" alt="How to use GFMs for multi-robots unknown each other?  Scale" width="1920" height="1080"></section>
+<section id="slide-25" data-number="25" aria-label="Slide 25"><img class="slide-image" data-src="slides/slide-25.jpg" alt="How to use GFMs for multi-robots unknown each other?  Scale" width="1920" height="1080"></section>
+<section id="slide-26" data-number="26" aria-label="Slide 26"><img class="slide-image" data-src="slides/slide-26.jpg" alt="MR.ScaleMaster ▸" width="1920" height="1080"></section>
+<section id="slide-27" data-number="27" aria-label="Slide 27"><img class="slide-image" data-src="slides/slide-27.jpg" alt="MR.ScaleMaster ▸" width="1920" height="1080"><video class="slide-video" style="left:0.000000%;top:26.196442%;width:100.000000%;height:62.195888%" data-src="media/media4-web.mp4" poster="media/media4-web.jpg" controls playsinline preload="none" aria-label="Slide 27 video"></video></section>
+<section id="slide-28" data-number="28" aria-label="Slide 28"><img class="slide-image" data-src="slides/slide-28.jpg" alt="MR.ScaleMaster : A good perception system for reasoner" width="1920" height="1080"></section>
+<section id="slide-29" data-number="29" aria-label="Slide 29"><img class="slide-image" data-src="slides/slide-29.jpg" alt="LT-mem: Lifelong Memory Management System Lifelong scene understanding. LT-Mem won the IROS 2026 Best Paper Award, 1 of 1,933 papers." width="1920" height="1080"></section>
+<section id="slide-30" data-number="30" aria-label="Slide 30"><img class="slide-image" data-src="slides/slide-30.jpg" alt="Existing works vs. LT-Mem Capability. LT-Mem won the IROS 2026 Best Paper Award, 1 of 1,933 papers." width="1920" height="1080"></section>
+<section id="slide-31" data-number="31" aria-label="Slide 31"><img class="slide-image" data-src="slides/slide-31.jpg" alt="LT-mem: The proposed pipeline ▸ LT-Mem: Volatility-Aware. LT-Mem won the IROS 2026 Best Paper Award, 1 of 1,933 papers." width="1920" height="1080"></section>
+<section id="slide-32" data-number="32" aria-label="Slide 32"><img class="slide-image" data-src="slides/slide-32.jpg" alt="LT-mem: Lifelong Memory Management System Tri-memory system. LT-Mem won the IROS 2026 Best Paper Award, 1 of 1,933 papers." width="1920" height="1080"></section>
+<section id="slide-33" data-number="33" aria-label="Slide 33"><img class="slide-image" data-src="slides/slide-33.jpg" alt="LT-mem: Lifelong Memory Management System Volatility-aware memory updates. LT-Mem won the IROS 2026 Best Paper Award, 1 of 1,933 papers." width="1920" height="1080"></section>
+<section id="slide-34" data-number="34" aria-label="Slide 34"><img class="slide-image" data-src="slides/slide-34.jpg" alt="LT-mem: Lifelong Memory Management System ▸ LT-Mem: Volatility-Aware. LT-Mem won the IROS 2026 Best Paper Award, 1 of 1,933 papers." width="1920" height="1080"></section>
+<section id="slide-35" data-number="35" aria-label="Slide 35"><img class="slide-image" data-src="slides/slide-35.jpg" alt="LT-mem: Lifelong Memory Management System Volatility-aware memory updates" width="1920" height="1080"></section>
+<section id="slide-36" data-number="36" aria-label="Slide 36"><img class="slide-image" data-src="slides/slide-36.jpg" alt="LT-mem: Lifelong Memory Management System Long-term Navigation VQA (LT-VQA dataset). LT-Mem won the IROS 2026 Best Paper Award, 1 of 1,933 papers." width="1920" height="1080"></section>
+<section id="slide-37" data-number="37" aria-label="Slide 37"><img class="slide-image" data-src="slides/slide-37.jpg" alt="LT-mem: Lifelong Memory Management System Long-term Navigation VQA (LT-VQA dataset). LT-Mem won the IROS 2026 Best Paper Award, 1 of 1,933 papers." width="1920" height="1080"></section>
+<section id="slide-38" data-number="38" aria-label="Slide 38"><img class="slide-image" data-src="slides/slide-38.jpg" alt="LT-mem: Lifelong Memory Management System Both effective and efficient.. LT-Mem won the IROS 2026 Best Paper Award, 1 of 1,933 papers." width="1920" height="1080"></section>
+<section id="slide-39" data-number="39" aria-label="Slide 39"><img class="slide-image" data-src="slides/slide-39.jpg" alt="Future directions and Ongoing Projects" width="1920" height="1080"></section>
+<section id="slide-40" data-number="40" aria-label="Slide 40"><img class="slide-image" data-src="slides/slide-40.jpg" alt="What We’ve Built So Far :" width="1920" height="1080"></section>
+<section id="slide-41" data-number="41" aria-label="Slide 41"><img class="slide-image" data-src="slides/slide-41.jpg" alt="Human-like  instructions?" width="1920" height="1080"></section>
+<section id="slide-42" data-number="42" aria-label="Slide 42"><img class="slide-image" data-src="slides/slide-42.jpg" alt="NaViRrator :" width="1920" height="1080"></section>
+<section id="slide-43" data-number="43" aria-label="Slide 43"><img class="slide-image" data-src="slides/slide-43.jpg" alt="NaViRrator :" width="1920" height="1080"></section>
+<section id="slide-44" data-number="44" aria-label="Slide 44"><img class="slide-image" data-src="slides/slide-44.jpg" alt="Multi-hop Bidirectional  Interactions for Disambiguation" width="1920" height="1080"></section>
+<section id="slide-45" data-number="45" aria-label="Slide 45"><img class="slide-image" data-src="slides/slide-45.jpg" alt="Thanks to the all Researchers and Collaborators! You!" width="1920" height="1080"></section>
+  </div></main>
+  <footer class="toolbar">
+    <button type="button" id="offline-download" class="download" aria-live="polite" title="Download all 45 slides and 3 videos. Unzip, then open index.html for offline use.">Download offline</button>
+    <div class="identity"><strong>From Maps to Memory · 30-minute edition</strong><span>Giseop Kim · Invited Talk · <a href="https://icrita.org/invited-speakers/" target="_blank" rel="noopener" title="RiTA 2026 invited speakers">RiTA 2026 · Daejeon</a></span></div>
+    <div class="navigation">
+      <button id="previous" aria-label="Previous slide" title="Previous slide (←)">←</button>
+      <input id="page" type="number" min="1" max="45" value="1" aria-label="Slide number">
+      <span class="count">/ 45</span>
+      <button id="next" aria-label="Next slide" title="Next slide (→)">→</button>
+    </div>
+    <div class="tools">
+      <span class="hint">← → to navigate</span>
+      <select id="videos" aria-label="Jump to video slide"><option value="">Videos</option><option value="5">Video · Campus autonomous driving</option><option value="22">Video · Visual SLAM</option><option value="27">Video · MR.ScaleMaster demo</option></select>
+      <button id="overview" title="All slides">All slides</button>
+      <button id="fullscreen" title="Fullscreen (F)">Fullscreen</button>
+    </div>
+  </footer>
+  <dialog id="slide-list" aria-label="All slides"><div class="dialog-top"><h2>All slides</h2><button id="close-list">Close</button></div><div class="thumbs"></div></dialog>
+  <script defer src="vendor/fflate.js"></script>
+  <script defer src="assets/offline.js"></script>
+  <script src="vendor/reveal.js"></script>
+  <script src="assets/presentation.js"></script>
+</body>
+</html>
