@@ -1,4 +1,4 @@
-# From Maps to Memory
+# Toward Efficient, Scalable, and Human-Like Robot Navigation Intelligence
 
 Giseop Kim's 30-minute RiTA 2026 invited talk in Daejeon. This edition includes 46 slides and three embedded videos.
 

@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>From Maps to Memory · RiTA 2026 · 30-minute edition</title>
+  <title>Toward Efficient, Scalable, and Human-Like Robot Navigation Intelligence · RiTA 2026 · 30-minute edition</title>
   <meta name="description" content="The 46-slide edition of Giseop Kim's RiTA 2026 invited talk in Daejeon.">
-  <meta property="og:title" content="From Maps to Memory · RiTA 2026 · 30-minute edition">
+  <meta property="og:title" content="Toward Efficient, Scalable, and Human-Like Robot Navigation Intelligence · RiTA 2026 · 30-minute edition">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gisbi-kim.github.io/rita2026-talk-30min/">
   <link rel="canonical" href="https://gisbi-kim.github.io/rita2026-talk-30min/">
@@ -19,6 +19,10 @@
     .reveal{position:absolute;inset:0 0 64px;height:auto;color:#111;font-size:24px}
     .reveal .slides>section{padding:0;width:1920px;height:1080px;background:white;overflow:hidden}
     .reveal .slides img.slide-image{display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;box-shadow:none;object-fit:fill}
+    .reveal .slides .talk-title{position:absolute;left:100px;top:295px;width:1720px;height:330px;margin:0;padding:20px;background:#fff;color:#000;display:flex;align-items:center;text-align:left;font:700 78px/1.22 Arial,sans-serif;letter-spacing:-.02em}
+    .thumb-preview{position:relative;container-type:inline-size}
+    .thumb .title-thumb{position:absolute;left:5.208333%;top:27.314815%;width:89.583333%;height:30.555556%;padding:1.041667cqw;background:#fff;color:#000;display:flex;align-items:center;text-align:left;font:700 4.0625cqw/1.22 Arial,sans-serif;letter-spacing:-.02em}
+    .identity strong{max-width:clamp(220px,30vw,560px);overflow:hidden;text-overflow:ellipsis}
     .reveal .slides img.lesson-frame{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;background:#fff;clip-path:polygon(0 0,100% 0,100% 92%,87% 92%,87% 100%,0 100%);transition:none}
     .reveal .slides video.slide-video{position:absolute;max-width:none;max-height:none;margin:0;object-fit:fill;background:#000;z-index:2}
     .reveal .slides>section[data-page-badge]::after{content:attr(data-number);position:absolute;left:1731px;top:1009px;width:70px;height:42px;display:grid;place-items:center;background:var(--badge-background,#f2f2f2);color:var(--badge-color,#636363);font:24px Arial,sans-serif;z-index:3;pointer-events:none}
@@ -53,7 +57,7 @@
 </head>
 <body>
   <main class="reveal" aria-label="Presentation"><div class="slides">
-<section id="slide-1" data-number="1" aria-label="Slide 1"><img class="slide-image" data-src="slides/slide-01.jpg" alt="From Maps to Memory: Bridging the Perception–Reasoning Gap for Long-Term Robot Navigation. Giseop Kim, DGIST. RiTA 2026 Daejeon." width="1920" height="1080"></section>
+<section id="slide-1" data-number="1" aria-label="Slide 1"><img class="slide-image" data-src="slides/slide-01.jpg" alt="Toward Efficient, Scalable, and Human-Like Robot Navigation Intelligence. Giseop Kim, DGIST. RiTA 2026 Daejeon." width="1920" height="1080"><h1 class="talk-title"><span>Toward Efficient, Scalable, and Human-Like<br>Robot Navigation Intelligence</span></h1></section>
 <section id="slide-2" data-number="2" aria-label="Slide 2"><img class="slide-image" data-src="slides/slide-02.jpg" alt="About Me 2022: PhD (KAIST, South Korea)" width="1920" height="1080"></section>
 <section id="slide-iros-award" class="award-slide" data-number="3" aria-label="Slide 3">
   <h2>IROS 2026 Best Paper Award</h2>
@@ -123,7 +127,7 @@
   </div></main>
   <footer class="toolbar">
     <button type="button" id="offline-download" class="download" aria-live="polite" title="Download all 46 slides and 3 videos. Unzip, then open index.html for offline use.">Download offline</button>
-    <div class="identity"><strong>From Maps to Memory · 30-minute edition</strong><span>Giseop Kim · Invited Talk · <a href="https://icrita.org/invited-speakers/" target="_blank" rel="noopener" title="RiTA 2026 invited speakers">RiTA 2026 · Daejeon</a></span></div>
+    <div class="identity"><strong title="Toward Efficient, Scalable, and Human-Like Robot Navigation Intelligence">Toward Efficient, Scalable, and Human-Like Robot Navigation Intelligence</strong><span>Giseop Kim · Invited Talk · <a href="https://icrita.org/invited-speakers/" target="_blank" rel="noopener" title="RiTA 2026 invited speakers">RiTA 2026 · Daejeon</a></span></div>
     <div class="navigation">
       <button id="previous" aria-label="Previous slide" title="Previous slide (←)">←</button>
       <input id="page" type="number" min="1" max="46" value="1" aria-label="Slide number">
@@ -139,8 +143,8 @@
   </footer>
   <dialog id="slide-list" aria-label="All slides"><div class="dialog-top"><h2>All slides</h2><button id="close-list">Close</button></div><div class="thumbs"></div></dialog>
   <script defer src="vendor/fflate.js"></script>
-  <script defer src="assets/offline.js?v=award-slide"></script>
+  <script defer src="assets/offline.js?v=navigation-title"></script>
   <script src="vendor/reveal.js"></script>
-  <script src="assets/presentation.js?v=award-slide"></script>
+  <script src="assets/presentation.js?v=navigation-title"></script>
 </body>
 </html>

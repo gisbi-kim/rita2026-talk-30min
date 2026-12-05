@@ -12,7 +12,7 @@
     ['script[src]', ['src']],
   ];
   const readme = [
-    'FROM MAPS TO MEMORY — OFFLINE PRESENTATION',
+    'TOWARD EFFICIENT, SCALABLE, AND HUMAN-LIKE ROBOT NAVIGATION INTELLIGENCE — OFFLINE PRESENTATION',
     'Giseop Kim · RiTA 2026 · Daejeon',
     '',
     'Extract the entire ZIP and open index.html in a modern browser.',
